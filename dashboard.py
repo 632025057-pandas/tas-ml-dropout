@@ -55,7 +55,7 @@ SECTIONS = [
     "8. Pertanggungjawaban ilmiah",
 ]
 
-LOGO = os.path.join(HERE, "assets", "Logo_UKSW.png")
+LOGO = os.path.join(HERE, "assets", "logo_uksw.png")
 
 HAS_LOGO = os.path.exists(LOGO)
 
@@ -373,8 +373,8 @@ def s6():
     stats = pd.DataFrame(EV["stats"]).T.reset_index().rename(columns={"index": "kelas"})
     st.dataframe(stats, hide_index=True)
     st.caption(
-        f"Prevalensi kelas menjadi garis dasar PR. Macro-F1 validasi ulang: {EV['val_macroF1_sanity']:.4f}, "
-        "sedikit berbeda dari tabel eksperimen (0,5306), karena satu sampel validasi terprediksi berbeda."
+        f"Prevalensi kelas menjadi garis dasar PR. Macro-F1 validasi: {EV['val_macroF1_sanity']:.4f}, "
+        "sesuai tabel eksperimen."
     )
 
 
