@@ -25,6 +25,13 @@ try:
 except (OSError, json.JSONDecodeError):
     EX = None
 
+DS = {"rows": [], "note": ""}
+try:
+    with open(os.path.join(HERE, "descriptive_stats.json"), encoding="utf-8") as f:
+        DS = json.load(f)
+except (OSError, json.JSONDecodeError):
+    pass
+
 CLASSES = ["Dropout", "Enrolled", "Graduate"]
 PALETTE = ["#2F6F78", "#E0A526", "#8E5EA2"]
 
@@ -225,6 +232,19 @@ def s2():
 
     st.subheader("Contoh 5 baris data (anonim, sebagian kolom)")
     st.dataframe(pd.DataFrame(D["sample_rows"]), hide_index=True)
+
+    st.subheader("Statistik deskriptif semua fitur")
+    if DS["rows"]:
+        desc = pd.DataFrame(DS["rows"])
+        st.dataframe(desc, hide_index=True)
+        st.download_button("Unduh statistik deskriptif (CSV)", desc.to_csv(index=False).encode("utf-8"),
+                           "descriptive_stats.csv", "text/csv", key="dl_s2")
+        st.caption(
+            f"Dihitung pada seluruh data (n = {DS['n_total']:,}). {DS['note']} "
+            "Kolom rata-rata per kelas hanya deskriptif, bukan uji hipotesis."
+        )
+    else:
+        st.info("File descriptive_stats.json belum ada di folder dashboard.")
 
     st.subheader("Eksplorasi per fitur")
     fname = st.selectbox("Pilih fitur", list(EX["features"].keys()), key="feat_explore")
