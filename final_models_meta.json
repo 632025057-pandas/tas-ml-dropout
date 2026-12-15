@@ -1,0 +1,85 @@
+{
+  "split": {
+    "rule": "stratified 60/20/20 on Target, random_state=42",
+    "train_plus_val_rows": 3539,
+    "test_rows": 885
+  },
+  "model": "LogisticRegression(C=10, max_iter=5000), StandardScaler + OneHotEncoder(handle_unknown=ignore)",
+  "categorical_columns": [
+    "Marital status",
+    "Application mode",
+    "Course",
+    "Previous qualification",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation"
+  ],
+  "test_results_read_once": {
+    "A_early": {
+      "n_features_raw": 21,
+      "test_macroF1": 0.5572,
+      "test_recall": {
+        "Dropout": 0.6303,
+        "Enrolled": 0.2201,
+        "Graduate": 0.81
+      },
+      "confusion_rows_true_cols_pred": [
+        [
+          179,
+          16,
+          89
+        ],
+        [
+          37,
+          35,
+          87
+        ],
+        [
+          56,
+          28,
+          358
+        ]
+      ]
+    },
+    "B_late": {
+      "n_features_raw": 33,
+      "test_macroF1": 0.7184,
+      "test_recall": {
+        "Dropout": 0.7993,
+        "Enrolled": 0.4403,
+        "Graduate": 0.8937
+      },
+      "confusion_rows_true_cols_pred": [
+        [
+          227,
+          28,
+          29
+        ],
+        [
+          32,
+          70,
+          57
+        ],
+        [
+          20,
+          27,
+          395
+        ]
+      ]
+    }
+  },
+  "versions": {
+    "python_pkgs": {
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.5",
+      "joblib": "1.6.0"
+    }
+  },
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ]
+}

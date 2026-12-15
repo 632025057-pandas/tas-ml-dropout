@@ -1,0 +1,359 @@
+{
+ "categorical": {
+  "Marital status": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "Application mode": [
+   1,
+   2,
+   5,
+   7,
+   10,
+   15,
+   16,
+   17,
+   18,
+   26,
+   27,
+   39,
+   42,
+   43,
+   44,
+   51,
+   53,
+   57
+  ],
+  "Course": [
+   33,
+   171,
+   8014,
+   9003,
+   9070,
+   9085,
+   9119,
+   9130,
+   9147,
+   9238,
+   9254,
+   9500,
+   9556,
+   9670,
+   9773,
+   9853,
+   9991
+  ],
+  "Previous qualification": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   12,
+   14,
+   15,
+   19,
+   38,
+   39,
+   40,
+   42,
+   43
+  ],
+  "Nacionality": [
+   1,
+   2,
+   6,
+   11,
+   13,
+   14,
+   21,
+   22,
+   24,
+   26,
+   32,
+   41,
+   62,
+   100,
+   101,
+   103,
+   108
+  ],
+  "Mother's qualification": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12,
+   14,
+   18,
+   19,
+   22,
+   26,
+   29,
+   30,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ],
+  "Father's qualification": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   18,
+   19,
+   20,
+   22,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ],
+  "Mother's occupation": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   90,
+   99,
+   122,
+   123,
+   131,
+   132,
+   134,
+   141,
+   143,
+   144,
+   151,
+   152,
+   153,
+   171,
+   175,
+   191,
+   192,
+   193,
+   194
+  ],
+  "Father's occupation": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   90,
+   99,
+   101,
+   102,
+   103,
+   112,
+   114,
+   122,
+   123,
+   131,
+   134,
+   135,
+   141,
+   143,
+   144,
+   151,
+   152,
+   153,
+   154,
+   161,
+   163,
+   171,
+   172,
+   175,
+   181,
+   182,
+   183,
+   192,
+   193,
+   194,
+   195
+  ]
+ },
+ "numeric_enroll": {
+  "Application order": {
+   "min": 0.0,
+   "max": 9.0,
+   "median": 1.0
+  },
+  "Daytime/evening attendance": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "Previous qualification (grade)": {
+   "min": 95.0,
+   "max": 190.0,
+   "median": 133.1
+  },
+  "Admission grade": {
+   "min": 95.0,
+   "max": 190.0,
+   "median": 126.2
+  },
+  "Displaced": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "Educational special needs": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  },
+  "Debtor": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  },
+  "Tuition fees up to date": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "Gender": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  },
+  "Scholarship holder": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  },
+  "Age at enrollment": {
+   "min": 17.0,
+   "max": 70.0,
+   "median": 20.0
+  },
+  "International": {
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  }
+ },
+ "semester": {
+  "Curricular units 1st sem (credited)": {
+   "min": 0.0,
+   "max": 20.0,
+   "median": 0.0
+  },
+  "Curricular units 1st sem (enrolled)": {
+   "min": 0.0,
+   "max": 26.0,
+   "median": 6.0
+  },
+  "Curricular units 1st sem (evaluations)": {
+   "min": 0.0,
+   "max": 45.0,
+   "median": 8.0
+  },
+  "Curricular units 1st sem (approved)": {
+   "min": 0.0,
+   "max": 26.0,
+   "median": 5.0
+  },
+  "Curricular units 1st sem (grade)": {
+   "min": 0.0,
+   "max": 18.875,
+   "median": 12.288
+  },
+  "Curricular units 1st sem (without evaluations)": {
+   "min": 0.0,
+   "max": 12.0,
+   "median": 0.0
+  },
+  "Curricular units 2nd sem (credited)": {
+   "min": 0.0,
+   "max": 19.0,
+   "median": 0.0
+  },
+  "Curricular units 2nd sem (enrolled)": {
+   "min": 0.0,
+   "max": 23.0,
+   "median": 6.0
+  },
+  "Curricular units 2nd sem (evaluations)": {
+   "min": 0.0,
+   "max": 33.0,
+   "median": 8.0
+  },
+  "Curricular units 2nd sem (approved)": {
+   "min": 0.0,
+   "max": 20.0,
+   "median": 5.0
+  },
+  "Curricular units 2nd sem (grade)": {
+   "min": 0.0,
+   "max": 18.571428571428573,
+   "median": 12.2
+  },
+  "Curricular units 2nd sem (without evaluations)": {
+   "min": 0.0,
+   "max": 12.0,
+   "median": 0.0
+  }
+ },
+ "classes": [
+  "Dropout",
+  "Enrolled",
+  "Graduate"
+ ]
+}
