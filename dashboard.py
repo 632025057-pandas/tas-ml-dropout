@@ -55,7 +55,7 @@ SECTIONS = [
     "8. Pertanggungjawaban ilmiah",
 ]
 
-LOGO = os.path.join(HERE, "assets", "logo_uksw.png")
+LOGO = os.path.join(HERE, "assets", "Logo_UKSW.png")
 
 HAS_LOGO = os.path.exists(LOGO)
 
