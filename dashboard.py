@@ -57,7 +57,10 @@ SECTIONS = [
 
 LOGO = os.path.join(HERE, "assets", "logo_uksw.png")
 
-st.set_page_config(page_title="Prediksi Dropout Mahasiswa · MR446", page_icon=LOGO, layout="wide")
+HAS_LOGO = os.path.exists(LOGO)
+
+st.set_page_config(page_title="Prediksi Dropout Mahasiswa · MR446",
+                   page_icon=LOGO if HAS_LOGO else "🎓", layout="wide")
 
 if EV is None or EX is None:
     st.error(
@@ -129,7 +132,8 @@ best_test = D["test_results"]["B_late"]["test_macroF1"]
 base_test = D["test_results"]["A_early"]["test_macroF1"]
 logo_col, hero_col = st.columns([1, 4.6], vertical_alignment="center")
 with logo_col:
-    st.image(LOGO, width=160)
+    if HAS_LOGO:
+        st.image(LOGO, width=160)
 with hero_col:
     st.markdown(
         """
